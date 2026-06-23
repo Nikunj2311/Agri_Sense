@@ -1,0 +1,11 @@
+// lib/modules/weather/weather_binding.dart
+
+import 'package:get/get.dart';
+import 'weather_controller.dart';
+
+class WeatherBinding extends Bindings {
+  @override
+  void dependencies() {
+    Get.lazyPut<WeatherController>(() => WeatherController());
+  }
+}

@@ -1,0 +1,48 @@
+Analyzing agrisense...                                          
+
+  error • Target of URI doesn't exist: '../modules/rx_doctor/rx_view.dart' • lib/core/utils/app_routes.dart:12:8 • uri_does_not_exist
+  error • Target of URI doesn't exist: '../modules/market_price/market_price_binding.dart' • lib/core/utils/app_routes.dart:19:8 • uri_does_not_exist
+  error • Target of URI doesn't exist: '../modules/rx_doctor/rx_binding.dart' • lib/core/utils/app_routes.dart:20:8 • uri_does_not_exist
+  error • The method 'MarketPriceBinding' isn't defined for the type 'AppRoutes' • lib/core/utils/app_routes.dart:72:16 • undefined_method
+  error • The name 'RxView' isn't a class • lib/core/utils/app_routes.dart:76:25 • creation_with_non_type
+  error • The method 'RxBinding' isn't defined for the type 'AppRoutes' • lib/core/utils/app_routes.dart:77:16 • undefined_method
+warning • Unused import: '../../widgets/weather_warning_card.dart' • lib/modules/disease_detection/disease_result_view.dart:4:8 • unused_import
+warning • A value for optional parameter 'accentColor' isn't ever given • lib/modules/disease_detection/disease_result_view.dart:261:89 • unused_element_parameter
+   info • Use 'const' with the constructor to improve performance • lib/modules/disease_detection/disease_view.dart:92:11 • prefer_const_constructors
+   info • Use 'const' literals as arguments to constructors of '@immutable' classes • lib/modules/disease_detection/disease_view.dart:94:23 • prefer_const_literals_to_create_immutables
+   info • Use 'const' with the constructor to improve performance • lib/modules/history/history_view.dart:29:18 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/modules/history/history_view.dart:29:32 • prefer_const_constructors
+   info • Use 'const' literals as arguments to constructors of '@immutable' classes • lib/modules/history/history_view.dart:29:94 • prefer_const_literals_to_create_immutables
+  error • The getter 'secondary' isn't defined for the type 'AppColors' • lib/modules/home/home_view.dart:162:44 • undefined_getter
+   info • Use 'const' with the constructor to improve performance • lib/modules/home/home_view.dart:257:11 • prefer_const_constructors
+   info • Use 'const' literals as arguments to constructors of '@immutable' classes • lib/modules/home/home_view.dart:269:21 • prefer_const_literals_to_create_immutables
+   info • Use 'const' literals as arguments to constructors of '@immutable' classes • lib/modules/home/home_view.dart:278:21 • prefer_const_literals_to_create_immutables
+   info • Use 'const' literals as arguments to constructors of '@immutable' classes • lib/modules/home/home_view.dart:291:21 • prefer_const_literals_to_create_immutables
+   info • Use 'const' with the constructor to improve performance • lib/modules/home/home_view.dart:377:9 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/modules/home/home_view.dart:419:9 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/modules/home/home_view.dart:477:9 • prefer_const_constructors
+   info • Unnecessary override • lib/modules/market_price/market_price_controller.dart:27:8 • unnecessary_overrides
+   info • Use 'const' for final variables initialized to a constant value • lib/modules/market_price/market_price_view.dart:292:27 • prefer_const_declarations
+  error • The name 'RxController' is defined in the libraries 'package:crop_app/modules/rx_doctor/rx_controller.dart' and 'package:get/get_state_manager/src/simple/get_controllers.dart (via package:get/get.dart)' • lib/modules/rx_doctor/rx_binding.dart:7:17 • ambiguous_import
+  error • 'RxController' isn't a function • lib/modules/rx_doctor/rx_binding.dart:7:37 • invocation_of_non_function
+  error • The name 'RxController' is defined in the libraries 'package:crop_app/modules/rx_doctor/rx_controller.dart' and 'package:get/get_state_manager/src/simple/get_controllers.dart (via package:get/get.dart)' • lib/modules/rx_doctor/rx_binding.dart:7:37 • ambiguous_import
+  error • The name 'RxController' is defined in the libraries 'package:crop_app/modules/rx_doctor/rx_controller.dart' and 'package:get/get_state_manager/src/simple/get_controllers.dart (via package:get/get.dart)' • lib/modules/rx_doctor/rx_view.dart:7:30 • ambiguous_import
+  error • The getter 'background' isn't defined for the type 'AppColors' • lib/modules/rx_doctor/rx_view.dart:13:34 • undefined_getter
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/rx_doctor/rx_view.dart:45:41 • deprecated_member_use
+  error • Invalid constant value • lib/modules/rx_doctor/rx_view.dart:95:57 • invalid_constant
+  error • The getter 'error' isn't defined for the type 'AppColors' • lib/modules/rx_doctor/rx_view.dart:95:67 • undefined_getter
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/rx_doctor/rx_view.dart:168:41 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/rx_doctor/rx_view.dart:169:41 • deprecated_member_use
+   info • Unnecessary use of string interpolation • lib/modules/yield_prediction/yield_result_view.dart:156:26 • unnecessary_string_interpolations
+   info • Use 'const' with the constructor to improve performance • lib/modules/yield_prediction/yield_result_view.dart:175:15 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/modules/yield_prediction/yield_result_view.dart:177:24 • prefer_const_constructors
+   info • Use 'const' literals as arguments to constructors of '@immutable' classes • lib/modules/yield_prediction/yield_result_view.dart:177:41 • prefer_const_literals_to_create_immutables
+   info • Use 'const' with the constructor to improve performance • lib/modules/yield_prediction/yield_result_view.dart:178:19 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/modules/yield_prediction/yield_result_view.dart:179:19 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/modules/yield_prediction/yield_result_view.dart:180:19 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/modules/yield_prediction/yield_result_view.dart:181:19 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/modules/yield_prediction/yield_result_view.dart:182:19 • prefer_const_constructors
+   info • The import of 'package:flutter/services.dart' is unnecessary because all of the used elements are also provided by the import of 'package:flutter/material.dart' • lib/modules/yield_prediction/yield_view.dart:2:8 • unnecessary_import
+   info • Use 'const' with the constructor to improve performance • lib/voice_assistant/voice_overlay.dart:174:19 • prefer_const_constructors
+   info • Don't invoke 'print' in production code • lib/voice_assistant/voice_service.dart:20:27 • avoid_print
+
